@@ -59,3 +59,5 @@ the whole site to GitHub Pages.
 - [USBArmyKnife](https://github.com/i-am-shodan/USBArmyKnife) by [@i-am-shodan](https://github.com/i-am-shodan)
 - [ESP Web Tools](https://esphome.github.io/esp-web-tools/) by the ESPHome project
 - Inspired by [squeezelite-esp32-install](https://github.com/balloob/squeezelite-esp32-install)
+# Trigger workflow re-enable
+# Trigger workflow re-enable
